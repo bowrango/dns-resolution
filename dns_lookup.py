@@ -8,7 +8,7 @@ ROOT_SERVER = "10.0.0.1"
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Test the student DNS resolvers on one domain.")
+    parser = argparse.ArgumentParser(description="Test the DNS resolvers on one domain.")
     parser.add_argument("domain", help="Domain name to resolve, e.g. alpha.test")
     parser.add_argument("--mode", choices=["recursive", "iterative", "both"], default="both", help="Which resolver to test")
     args = parser.parse_args()
